@@ -1,7 +1,7 @@
 <h1 align="center">S01 - Paradigmas da Programação</h1>
 
 <p align="center">
-  <img src="http://img.shields.io/static/v1?label=STATUS&message=EM%20DESENVOLVIMENTO&color=GREEN&style=for-the-badge"/>
+  <img src="http://img.shields.io/static/v1?label=STATUS&message=CONCLU%C3%8DDO&color=007ec6&style=for-the-badge"/>
 </p>
 
 ## Índice
@@ -17,7 +17,7 @@ Repositório pessoal com os relatórios feitos durante a disciplina **S01 - Para
 
 ## Estrutura do Repositório
 
-Os relatórios são organizados em pastas numeradas, de **Relatório 01** a **Relatório 13**. Dentro de cada relatório, os exercícios ficam separados em arquivos individuais.
+Os relatórios são organizados em pastas numeradas, de **Relatório 01** a **Relatório 15**. Dentro de cada relatório, os exercícios ficam separados em arquivos individuais.
 
 > Cada pasta `Relatorio XX` contém os exercícios daquela entrega, nomeados individualmente para facilitar a navegação e a correção.
 
